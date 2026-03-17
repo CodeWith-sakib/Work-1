@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Prajapati - Professional Video Editor | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Spotlight Cursor Effect -->
+    <div id="spotlight" class="spotlight"></div>
+
+    <nav class="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold">
+                <span class="neon-purple">Aman</span> Prajapati
+            </div>
+
+            <div class="nav-desktop hidden md:flex space-x-8">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#portfolio" class="nav-link">Works</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <button class="mobile-menu md:hidden text-2xl" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="hidden md:hidden bg-black/80 backdrop-blur-sm border-t border-purple-500/20">
+            <div class="px-4 py-4 space-y-4">
+                <a href="#home" class="block nav-link">Home</a>
+                <a href="#about" class="block nav-link">About</a>
+                <a href="#portfolio" class="block nav-link">Portfolio</a>
+                <a href="#services" class="block nav-link">Services</a>
+                <a href="#contact" class="block nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home"
+        class="hero-gradient relative min-h-screen flex items-center justify-center overflow-hidden py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 fade-in">
+                I Turn Raw Footage Into<br>
+                <span class="bg-gradient-to-r from-purple-500 to-blue-500 bg-clip-text text-transparent">
+                    Engaging Visual Stories
+                </span>
+            </h1>
+
+            <p class="text-xl md:text-2xl text-gray-400 mb-12 fade-in" style="animation-delay: 0.2s;">
+                Professional video editing for podcasts, reels, events & short-form content
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-6 justify-center fade-in" style="animation-delay: 0.4s;">
+                <button class="btn-primary" onclick="scrollToSection('#portfolio')">
+                    <i class="fas fa-play mr-2"></i> View My Work
+                </button>
+                <button class="btn-secondary" onclick="scrollToSection('#contact')">
+                    <i class="fas fa-envelope mr-2"></i> Hire Me
+                </button>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-purple-500 text-2xl"></i>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-gradient-to-b from-black via-gray-900/20 to-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="section-reveal">
+                    <h1 class="greeting-heading"><span class="greeting-text">Hello, I'm</span><br><span
+                            class="name-highlight">Aman Prajapati</span></h1>
+                    <p class="text-gray-300 text-lg mb-6 mt-8">
+                        I'm a passionate video editor who transforms raw footage into compelling visual narratives. With
+                        expertise in podcast trailers, Instagram reels, event highlights, and YouTube short-form
+                        content, I combine technical precision with creative storytelling.
+                    </p>
+                    <p class="text-gray-400 mb-8">
+                        My editing style focuses on smooth transitions, professional color grading, and rhythm that
+                        keeps viewers engaged from the first frame to the last. I believe every second of video should
+                        count and every edit should serve the story.
+                    </p>
+                    <div class="flex gap-4">
+                        <button class="btn-primary" onclick="scrollToSection('#contact')">
+                            Let's Collaborate
+                        </button>
+                    </div>
+                </div>
+
+                <div class="section-reveal" style="animation-delay: 0.2s;">
+                    <div class="pentagon-container">
+                        <div class="pentagon-glow"></div>
+                        <img src="Assets/Aman1.png" alt="Aman Prajapati - Video Editor" class="pentagon-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-reveal">
+                <div class="gradient-line"></div>
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-subtitle">Explore my latest projects across different categories</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="portfolio-card section-reveal cursor-pointer" style="animation-delay: 0.3s;"
+                    onclick="openVideoModal('Assets/podcast.mp4')">
+                    <div class="portfolio-card-image">
+                        <video class="w-full h-full object-cover" muted loop preload="metadata" playsinline>
+                            <source src="Assets/podcast.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <div class="portfolio-card section-reveal cursor-pointer" style="animation-delay: 0.4s;"
+                    onclick="openVideoModal('Assets/v1.mp4')">
+                    <div class="portfolio-card-image">
+                        <video class="w-full h-full object-cover" muted loop preload="metadata" playsinline>
+                            <source src="Assets/v1.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <div class="portfolio-card section-reveal cursor-pointer" style="animation-delay: 0.5s;"
+                    onclick="openVideoModal('Assets/v2.mp4')">
+                    <div class="portfolio-card-image">
+                        <video class="w-full h-full object-cover" muted loop preload="metadata" playsinline>
+                            <source src="Assets/v2.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <div class="portfolio-card section-reveal cursor-pointer" style="animation-delay: 0.3s;"
+                    onclick="openVideoModal('Assets/v3.mp4')">
+                    <div class="portfolio-card-image">
+                        <video class="w-full h-full object-cover" muted loop preload="metadata" playsinline>
+                            <source src="Assets/v3.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <div class="portfolio-card section-reveal cursor-pointer" style="animation-delay: 0.4s;"
+                    onclick="openVideoModal('Assets/v4.mp4')">
+                    <div class="portfolio-card-image">
+                        <video class="w-full h-full object-cover" muted loop preload="metadata" playsinline>
+                            <source src="Assets/v4.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <div class="portfolio-card section-reveal cursor-pointer" style="animation-delay: 0.5s;"
+                    onclick="openVideoModal('Assets/v6.mp4')">
+                    <div class="portfolio-card-image">
+                        <video class="w-full h-full object-cover" muted loop preload="metadata" playsinline>
+                            <source src="Assets/v6.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <div class="portfolio-card section-reveal cursor-pointer" style="animation-delay: 0.3s;"
+                    onclick="openVideoModal('Assets/v8.mp4')">
+                    <div class="portfolio-card-image">
+                        <video class="w-full h-full object-cover" muted loop preload="metadata" playsinline>
+                            <source src="Assets/v8.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <div class="portfolio-card section-reveal cursor-pointer" style="animation-delay: 0.4s;"
+                    onclick="openVideoModal('Assets/v7.mp4')">
+                    <div class="portfolio-card-image">
+                        <video class="w-full h-full object-cover" muted loop preload="metadata" playsinline>
+                            <source src="Assets/v7.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <div class="portfolio-card section-reveal cursor-pointer" style="animation-delay: 0.4s;"
+                    onclick="openVideoModal('Assets/v5.mp4')">
+                    <div class="portfolio-card-image">
+                        <video class="w-full h-full object-cover" muted loop preload="metadata" playsinline>
+                            <source src="Assets/v5.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Modal -->
+            <div id="videoModal" class="video-modal hidden">
+                <div class="video-modal-overlay" onclick="closeVideoModal()"></div>
+                <div class="video-modal-content">
+                    <button class="video-modal-close" onclick="closeVideoModal()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <video id="modalVideo" class="modal-video" controls>
+                        <source src="" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-gradient-to-b from-black via-purple-900/10 to-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-reveal">
+                <div class="gradient-line"></div>
+                <h2 class="section-title">Services</h2>
+                <p class="section-subtitle">Comprehensive video editing solutions tailored to your needs</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card section-reveal" style="animation-delay: 0.2s;">
+                    <div class="service-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Podcast Trailer Editing</h3>
+                    <p class="text-gray-400">
+                        Compelling podcast intros and trailers that hook listeners and drive subscriptions. Perfect for
+                        show promotions.
+                    </p>
+                </div>
+
+                <div class="service-card section-reveal" style="animation-delay: 0.3s;">
+                    <div class="service-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Instagram Reels</h3>
+                    <p class="text-gray-400">
+                        Viral-worthy short-form content with trending sounds, smooth transitions, and maximum engagement
+                        potential.
+                    </p>
+                </div>
+
+                <div class="service-card section-reveal" style="animation-delay: 0.4s;">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Event Highlights</h3>
+                    <p class="text-gray-400">
+                        Cinematic summaries of weddings, conferences, and celebrations. Professional color grading and
+                        pacing.
+                    </p>
+                </div>
+
+                <div class="service-card section-reveal" style="animation-delay: 0.5s;">
+                    <div class="service-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">YouTube Shorts</h3>
+                    <p class="text-gray-400">
+                        Fast-paced, vertical format videos optimized for YouTube Shorts with custom thumbnails and
+                        metadata.
+                    </p>
+                </div>
+
+                <div class="service-card section-reveal" style="animation-delay: 0.6s;">
+                    <div class="service-icon">
+                        <i class="fas fa-share"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Social Media Content</h3>
+                    <p class="text-gray-400">
+                        Custom content for TikTok, Instagram Stories, YouTube Shorts, and other social platforms.
+                        Multi-format delivery.
+                    </p>
+                </div>
+
+                <div class="service-card section-reveal" style="animation-delay: 0.7s;">
+                    <div class="service-icon">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Color Grading & Effects</h3>
+                    <p class="text-gray-400">
+                        Professional color correction, visual effects, and motion graphics to elevate your video's
+                        cinematic quality.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-reveal">
+                <div class="gradient-line"></div>
+                <h2 class="section-title">Achievements</h2>
+                <p class="section-subtitle">Metrics that speak to our impact and dedication</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8 mt-12">
+                <div class="text-center section-reveal" style="animation-delay: 0.2s;">
+                    <div class="stat-number counter" data-target="100">0</div>
+                    <p class="text-gray-400 mt-4">Videos Edited</p>
+                </div>
+
+                <div class="text-center section-reveal" style="animation-delay: 0.3s;">
+                    <div class="stat-number counter" data-target="10">0</div>
+                    <p class="text-gray-400 mt-4">Happy Clients</p>
+                </div>
+
+                <div class="text-center section-reveal" style="animation-delay: 0.4s;">
+                    <div class="stat-number counter" data-target="100">0</div>
+                    <p class="text-gray-400 mt-4">Thousand+ Views</p>
+                </div>
+
+                <div class="text-center section-reveal" style="animation-delay: 0.5s;">
+                    <div class="stat-number counter" data-target="2">0</div>
+                    <p class="text-gray-400 mt-4">Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gradient-to-b from-black via-purple-900/5 to-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-reveal">
+                <div class="gradient-line"></div>
+                <h2 class="section-title">Editing Software</h2>
+                <p class="section-subtitle">Tools I use to create professional content</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 mt-12 max-w-2xl mx-auto">
+                <div class="software-card section-reveal" style="animation-delay: 0.2s;">
+                    <div class="software-logo">
+                        <img src="Assets/Icon.jpeg" alt="CapCut Logo" class="software-logo-img">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">CapCut</h3>
+                    <p class="text-gray-400">Professional mobile and desktop video editing with advanced effects and
+                        transitions</p>
+                </div>
+
+                <div class="software-card section-reveal" style="animation-delay: 0.3s;">
+                    <div class="software-logo">
+                        <img src="Assets/premierpro.jpg" alt="Adobe Premiere Pro Logo" class="software-logo-img">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Adobe Premiere Pro</h3>
+                    <p class="text-gray-400">Industry-standard video editing software for cinematic quality productions
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="contact" class="py-20 bg-black">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-reveal">
+                <div class="gradient-line"></div>
+                <h2 class="section-title text-center">Let's Create Something Amazing</h2>
+                <p class="section-subtitle text-center">Get in touch and let's bring your vision to life</p>
+            </div>
+
+            <div class="grid md:grid-cols-1 gap-12 mb-12">
+                <div class="section-reveal" style="animation-delay: 0.2s;">
+                    <h3 class="text-2xl font-bold mb-8">Get In Touch</h3>
+
+                    <div class="mb-8">
+                        <h4 class="font-bold text-2xl  mb-2 neon-purple">Email</h4>
+                        <a class="text-lg" href="mailto:prajapatiaman1405@gmail.com"
+                            class="text-gray-400 hover:text-purple-500 transition">
+                            prajapatiaman1405@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="mb-8">
+                        <h4 class="font-bold text-2xl mb-2 neon-purple">Phone</h4>
+                        <a class="text-lg" href="tel:+919554808467"
+                            class="text-gray-400 hover:text-purple-500 transition">
+                            +91 95548 08467
+                        </a>
+                    </div>
+
+                    <div class="mb-8">
+                        <h4 class="font-bold text-2xl mb-4 neon-purple">Follow Me</h4>
+                        <div class="flex text-lg gap-4 h-30 w-30">
+                            <a href="https://www.instagram.com/amano.fficial000/" class="social-icon" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/aman-prajapati-546168338" class="social-icon"
+                                title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+
+                            <a href="https://wa.me/919554808467" class="social-icon" title="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CONTACT FORM COMMENTED OUT -->
+                <!-- <div class="section-reveal" style="animation-delay: 0.3s;">
+                    <form id="contactForm" class="space-y-6">
+                        <div class="success-message" id="successMessage">
+                            <i class="fas fa-check-circle mr-2"></i> Thanks for reaching out! I'll get back to you soon.
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Name</label>
+                            <input type="text" name="name" required class="form-input" placeholder="Your name">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Email</label>
+                            <input type="email" name="email" required class="form-input" placeholder="your@email.com">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Project Type</label>
+                            <select name="projectType" required class="form-input">
+                                <option value="">Select a project type</option>
+                                <option value="podcast">Podcast Editing</option>
+                                <option value="reels">Instagram Reels</option>
+                                <option value="events">Event Video</option>
+                                <option value="youtube">YouTube Content</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Message</label>
+                            <textarea name="message" required rows="4" class="form-input resize-none"
+                                placeholder="Tell me about your project..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary w-full" id="submitBtn">
+                            <i class="fas fa-paper-plane mr-2"></i> Send Message
+                        </button>
+                    </form>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black border-t border-purple-500/20 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+               
+                <div class="section-reveal">
+                    <h3 class="text-2xl font-bold mb-4">
+                        <span class="neon-purple">Aman</span> Prajapati
+                    </h3>
+                    <p class="text-gray-400 text-sm">Professional video editor creating engaging visual stories</p>
+                </div>
+
+               
+                <div class="section-reveal" style="animation-delay: 0.1s;">
+                    <h4 class="text-lg font-bold mb-4 neon-purple">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#portfolio" class="hover:text-purple-500 transition">Portfolio</a></li>
+                        <li><a href="#services" class="hover:text-purple-500 transition">Services</a></li>
+                        <li><a href="#contact" class="hover:text-purple-500 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="section-reveal" style="animation-delay: 0.2s;">
+                    <h4 class="text-lg font-bold mb-4 neon-purple">Services</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-purple-500 transition">Video Editing</a></li>
+                        <li><a href="#" class="hover:text-purple-500 transition">Color Grading</a></li>
+                        <li><a href="#" class="hover:text-purple-500 transition">Motion Graphics</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="section-reveal" style="animation-delay: 0.3s;">
+                    <h4 class="text-lg font-bold mb-4 neon-purple">Contact</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="mailto:prajapatiaman1405@gmail.com"
+                                class="hover:text-purple-500 transition">Email</a></li>
+                        <li><a href="tel:+919554808467" class="hover:text-purple-500 transition">+91 95548 08467</a>
+                        </li>
+                        <li><a href="https://wa.me/919554808467" class="hover:text-purple-500 transition">WhatsApp</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-purple-500/10 pt-8">
+
+                <div class="text-center text-gray-400">
+                    <p class="mb-2 text-xl">
+                        Made with <span class="text-purple-500">♥</span> by <a
+                            href="https://www.linkedin.com/in/mohammad-sakib-085972318/"
+                            class=" text-gray-400 hover:text-purple-500 transition-colors underline decoration-dotted underline-offset-4 transition">Mohammad
+                            Sakib</a>
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
